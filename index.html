@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=600, height=600, initial-scale=1">
+  <title>Daruma Drop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <section id="play-screen" class="screen">
+      <header class="topbar">
+        <div>
+          <h1>DARUMA DROP</h1>
+          <p id="hint">Swipe left or right</p>
+        </div>
+        <div class="score-box">
+          <span id="score">0</span>
+          <small>BEST <b id="best">0</b></small>
+        </div>
+      </header>
+
+      <canvas id="game" width="600" height="430" aria-label="Daruma Drop game"></canvas>
+
+      <footer class="controls">
+        <div id="left-indicator" class="side-indicator">LEFT</div>
+        <div class="timer-shell" aria-label="remaining energy">
+          <div id="timer-bar"></div>
+        </div>
+        <div id="right-indicator" class="side-indicator active">RIGHT</div>
+      </footer>
+    </section>
+
+    <section id="menu" class="overlay">
+      <div class="panel">
+        <h2 id="menu-title">DARUMA DROP</h2>
+        <p id="menu-copy">Strike from either side. If a red seal drops above you, switch sides.</p>
+        <button id="start-button" class="focusable" type="button">Start</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
